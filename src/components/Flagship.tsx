@@ -103,7 +103,7 @@ export function Flagship() {
             <div className="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
               <Image
                 src="/images/flag-right.JPG"
-                alt="SunnyAxis Global solar fan lifestyle product shot"
+                alt="SunnyAxis Global solar fan lifestyle  shot"
                 width={800}
                 height={1000}
                 className="w-full h-80 object-cover object-center"
